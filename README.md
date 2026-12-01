@@ -9,6 +9,8 @@ School project from *Modelli per le epidemie 2.0*, a lab of the [Research in Act
 
 SIR_ECHovid is a rewrite of SIR_ECovid, an app built by an earlier RiA group in 2020. It simulates the spread of an epidemic in a population of individuals placed on a grid, following the SIR (Susceptible, Infected, Removed) scheme with random encounters. The app was designed in Blockly, with Google Sheets for the output; `SIR_ECHovid.py` is the Python version of the program, generated from the Blockly blocks.
 
+The code in `SIR_ECHovid.py` is in Italian, as exported from the original Blockly program. `SIR_ECHovid_en.py` is the same program with names, comments, and docstrings translated into English; the logic is unchanged, and with the same random seed both files give identical output. Main names in the original: *infettivi* (infected), *guariti* (recovered), *deceduti* (deceased), *distanziamento* (distancing), *interazioni* (interactions), *giorno* (day), *CreaMatrice* (create grid).
+
 ## How the model works
 
 Each cell of the grid is one individual, and its value is its state:
@@ -43,7 +45,8 @@ The parameters are set with `Inizializzazione(sigma, lambda, gamma, tau, distanz
 The script uses only the Python standard library:
 
 ```bash
-python3 SIR_ECHovid.py
+python3 SIR_ECHovid.py      # original (Italian)
+python3 SIR_ECHovid_en.py   # English translation
 ```
 
 The example at the end of the file sets the parameters, creates a 5 × 5 population with 2 random initial infections, runs 10 days, and prints the daily number of infected individuals and the final grid. Change the values there to try other scenarios.
