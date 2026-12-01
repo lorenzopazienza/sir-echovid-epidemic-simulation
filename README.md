@@ -1,9 +1,9 @@
 # SIR_ECHovid: an agent-based epidemic simulation
 
-School project from *Modelli per le epidemie 2.0*, a lab of the [Research in Action](https://researchinaction.it/) (RiA) program at Liceo Scientifico G.B. Grassi, Latina, Italy, in the 2022/23 school year. The project was part of the school’s PCTO (alternanza scuola-lavoro, the Italian school-work program) and was carried out in our fourth year (class 4H).
+School project from *Modelli per le epidemie 2.0*, a lab of the [Research in Action](https://researchinaction.it/) (RiA) program at G.B. Grassi Science-Focused High School, Latina, Italy, in the 2022/23 school year. The project was part of the school’s PCTO (alternanza scuola-lavoro, the Italian school-work program) and was carried out in our fourth year (class 4H).
 
 **Students:** Alessio De Cesare, Stefano Manauzzi, Lorenzo Pazienza, Francesco Scaldarella, and Lavinia Soldera
-**With:** Prof. Eugenio Montefusco (Sapienza University of Rome); coordinated by Prof. Gualtiero Grassucci (Liceo Scientifico G.B. Grassi)
+**With:** Prof. Eugenio Montefusco (Sapienza University of Rome); coordinated by Prof. Gualtiero Grassucci (G.B. Grassi Science-Focused High School)
 
 ## What it is
 
